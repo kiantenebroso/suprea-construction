@@ -440,7 +440,7 @@ body {
 
 /* About Section */
 .about {
-    padding: 80px 0;
+    padding: 30px 0;
     background-color: var(--cinematic-blue);
     border-top: 1px solid var(--border-color);
 }
@@ -474,9 +474,9 @@ body {
 }
 
 .about-img-side img {
-    width: 60px;
-    height: 60px;
-    border-radius: 8px;
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 5px;
     object-fit: cover;
     box-shadow: var(--shadow-md);
     border: 2px solid var(--accent-silver);
@@ -484,8 +484,8 @@ body {
 }
 
 .about-placeholder {
-    width: 200px;
-    height: 150px;
+    width: 30px;
+    height: 30px;
     background: linear-gradient(135deg, var(--deep-blue), var(--faded-blue));
     border-radius: 20px;
     display: flex;
