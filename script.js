@@ -65,8 +65,8 @@ if (contactForm) {
             return;
         }
         
-        // Show success message (in a real application, this would send to a server)
-        alert('Thank you for your message! We will get back to you soon.');
+        // Show success message (in a real application, this would send to spsd@supreaphils.com)
+        alert('Thank you for your message! We will get back to you soon at spsd@supreaphils.com');
         this.reset();
     });
 }
